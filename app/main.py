@@ -21,3 +21,4 @@
 # git checkout <branch_name> (to switch to a specific branch)   
 # git checkout -b <branch_name> (to create a new branch and switch to it)
 # git branch -d <branch_name> (to delete a branch)git 
+# git pull origin <branch_name> (to pull changes from a specific branch after mmerging)
